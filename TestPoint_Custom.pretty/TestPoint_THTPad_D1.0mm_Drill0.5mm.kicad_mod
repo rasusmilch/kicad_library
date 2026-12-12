@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -1.4 0)
 		(layer "F.SilkS")
-		(uuid "cc79eaff-e60f-4194-a522-0cbccf06b96e")
+		(uuid "2e570072-77c6-421b-bccb-f94ca765b00b")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -20,7 +20,7 @@
 		(at 0 1.55 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "76e45f1a-cd3b-4f61-86c0-c4052e5c2322")
+		(uuid "2cc53e25-93b1-4f25-b51e-90b0fe0c59c3")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "147e9a66-eaa7-472c-88d5-04cd219d9d80")
+		(uuid "f4ee453c-6c2b-4119-8821-45863004585d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "06dadd4b-e7fa-4df1-b251-8dbdfeed2c0b")
+		(uuid "f52f2e3c-020b-4331-a306-0319b7f0a740")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -65,7 +65,18 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "534f7b27-49ae-483e-9815-53d5f6a504f9")
+		(uuid "d1ed6e8d-c7f3-4dc9-bfaf-4501320f8c53")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.7 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.SilkS")
+		(uuid "7c71bb67-9886-490a-94f0-4263f0a90e22")
 	)
 	(fp_circle
 		(center 0 0)
@@ -76,24 +87,24 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "94ef334b-8610-46c2-8210-21e2823fdf1f")
+		(uuid "e3a93e20-c360-4cde-baf6-93fd553def6b")
 	)
 	(fp_circle
 		(center 0 0)
-		(end 1.9 0)
+		(end 1.2 0)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(fill no)
-		(layer "User.1")
-		(uuid "605c11db-3fd9-4798-99c4-ec012e7c6116")
+		(layer "User.2")
+		(uuid "2ada6d73-e4f6-4a9b-b203-97f9a79b96a3")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 -1.4 0)
 		(unlocked yes)
 		(layer "B.SilkS")
-		(uuid "e77dbb87-7eb6-4d72-9c86-7e42c2de79dc")
+		(uuid "1a2e7603-2885-4f57-8e88-4cc0dc1b5528")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -105,7 +116,7 @@
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "6b666840-5baa-410d-af44-5f90df8e395c")
+		(uuid "94638930-edc9-4450-9f1d-abfe2312994c")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -121,7 +132,7 @@
 		(property pad_prop_testpoint)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "f6029a5f-889f-4cdf-8186-1bdb3a3ae861")
+		(uuid "a85747a2-7839-4185-bb82-71687d7ba53e")
 	)
 	(embedded_fonts no)
 )

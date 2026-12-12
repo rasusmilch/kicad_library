@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -1.448 0)
 		(layer "F.SilkS")
-		(uuid "355a7f43-4980-4d59-a8e6-005b19e2f5ee")
+		(uuid "aed05c4d-0d33-43d7-9ace-da068431b21d")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(at 0 1.55 0)
 		(layer "F.Fab")
-		(uuid "aa5aad3f-af3e-430f-bca4-b91b2b0d26c5")
+		(uuid "a1cc84f9-2d7d-433d-bc26-81428f12c7fe")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bfc397c6-2504-4327-bed1-38b014fb68ad")
+		(uuid "0390da11-c2d0-4727-9698-ba47b9c1ea8c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "49639051-90c8-47e7-8609-9936756650b1")
+		(uuid "25f6221b-8be9-40dd-b490-517185b91270")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -64,12 +64,23 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "fc1519bf-d516-4c71-94c0-fe9aab04e05d")
+		(uuid "d52d456c-a35a-452b-941e-b67d218d0f3d")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.2 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "User.2")
+		(uuid "50cb2076-ceaa-4d50-8a3c-5358326949d2")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 -1.45 0)
 		(layer "F.Fab")
-		(uuid "42216c4d-a74a-4723-888b-2254e3dc840a")
+		(uuid "7c6742df-7a54-438e-bb6a-978c278a0329")
 		(effects
 			(font
 				(size 1 1)
@@ -84,7 +95,7 @@
 		(property pad_prop_testpoint)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "72fd08e1-bf9a-4018-bd6b-528c987c9792")
+		(uuid "2c2f65cf-6afb-4259-99e1-648a01adacae")
 	)
 	(embedded_fonts no)
 )
